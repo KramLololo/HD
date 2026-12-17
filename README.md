@@ -254,14 +254,14 @@
 
 ## Keynotes
 
-- [ ] Keynotes-Gates-and-Channels, 3р.pdf 0,05 MB
-- [ ] Keynotes-Rave-I-Ching, 3р.pdf 0,12 MB
-- [ ] Keynoting the Lines, 7р.pdf 0,82 MB
-- [ ] Modern-Keynoting, 130р.pdf 20,60 MB
+- [x] Keynotes-Gates-and-Channels, 3р.pdf 0,05 MB
+- [x] Keynotes-Rave-I-Ching, 3р.pdf 0,12 MB
+- [x] Keynoting the Lines, 7р.pdf 0,82 MB
+- [x] Modern-Keynoting, 130р.pdf 20,60 MB
 - [ ] Overview of 64 Gates, 14р.pdf 1,82 MB
-- [ ] Role+&+Profiling+Keynotes, 12р.pdf 0,44 MB
-- [ ] The+36+Channels+(numerical+order), 12р.pdf 0,43 MB
-- [ ] Zodiac+Key+to+the+Gates+and+Lines, 6р.pdf 1,32 MB
+- [x] Role+&+Profiling+Keynotes, 12р.pdf 0,44 MB
+- [x] The+36+Channels+(numerical+order), 12р.pdf 0,43 MB
+- [x] Zodiac+Key+to+the+Gates+and+Lines, 6р.pdf 1,32 MB
 
 ## Catalogue Chronological
 
