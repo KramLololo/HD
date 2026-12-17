@@ -96,9 +96,9 @@
 
 ## Planets
 
-- [ ] I-Ching planets - Channels+with+Line+Structure - 36p.pdf 4,26 MB
+- [x] I-Ching planets - Channels+with+Line+Structure - 36p.pdf 4,26 MB
 - [ ] Planetary Conditioning.docx 0,15 MB
-- [ ] Planets through the gates, 20р.pdf 0,39 MB
+- [x] Planets through the gates, 20р.pdf 0,39 MB
 - [x] Ra Uru Hu - Planetary Conditioning (The Human Design Library), 38р.pdf 0,47 MB
 - [x] Ra Uru Hu - Understanding the Planets in Our Design, 43р.pdf 1,90 MB
 - [ ] Recent+History+of+Pluto.pdf 0,62 MB
