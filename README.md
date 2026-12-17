@@ -60,7 +60,7 @@
 - [ ] Ra Uru Hu - Story Lines, 82р.pdf 2,91 MB
 - [x] Ra Uru Hu - The 36 Roles-Genetic Continuity and Mastery of Lines, 76р.pdf 1,02 MB
 - [ ] Ra Uru Hu - The Cross of Life and the Nodes, 52р.pdf 0,55 MB
-- [ ] Ra Uru Hu - Variables That Which Binds Us, 216р.pdf 5,80 MB
+- [x] Ra Uru Hu - Variables That Which Binds Us, 216р.pdf 5,80 MB
 - [x] Ra Uru Hu - The Meaning of Your Variable in Your Life, 65p.pdf
 - [x] Ra Uru Hu - You and the Shadow, 53р.pdf 4,29 МВ
 
