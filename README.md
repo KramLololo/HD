@@ -112,7 +112,7 @@
 - [x] Ra Uru Hu - Rave Cosmology III. Dying Death. Bardo secure, 238р.pdf 7,11 MB
 - [x] Ra Uru Hu - Rave Cosmology IV. Nature and Mechanics of the Rave, 191р.pdf 3,07 MB
 - [x] Ra Uru Hu - Rave Cosmology V. Brahama's Night and Beyond, 178р.pdf 3,91 MB
-- [ ] Ra Uru Hu - Rave Cosmology VI. Profile, Purpose and Function, 167р.pdf 2,50 MB
+- [x] Ra Uru Hu - Rave Cosmology VI. Profile, Purpose and Function, 167р.pdf 2,50 MB
 - [x] Ra Uru Hu - Rave Cosmology VII. The Nature of Stars, 145р.pdf 4,60 MB
 - [x] Ra Uru Hu - Rave Cosmology VIII. Mystic Monologues, 152р.pdf 3,01 MB
 
