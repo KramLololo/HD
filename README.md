@@ -33,17 +33,17 @@
 ## Rave Psychology
 
 - [x] Ra Uru Hu - Advanced Base Theory-Facets and Frequencies, 158p.pdf 4,49 MB
-- [ ] Ra Uru Hu - Bases - The Five Dimensions and Their Relationship to Humanity.pdf 0,11 MB
+- [x] Ra Uru Hu - Bases - The Five Dimensions and Their Relationship to Humanity.pdf 0,11 MB
 - [x] Ra Uru Hu - Design Resonance Mapping - The Way of The Flesh, 119р.pdf 6,38 MB
 - [x] Ra Uru Hu - History of Geometry - Fractals, Nodes, Bases, 200p.pdf 5,55 MB
-- [ ] Ra Uru Hu - JAR - The Five Bases (JAR, 2002-2003).doc 0,24 MB
+- [x] Ra Uru Hu - JAR - The Five Bases (JAR, 2002-2003).doc 0,24 MB
 - [x] Ra Uru Hu - JAR - The Juxtaposition Theory, Bases, 56р.pdf 0,64 MB
 - [x] Ra Uru Hu - Lunar & Planetary Color, 213р.pdf 6,21 MB
-- [ ] Ra Uru Hu - MagneticMonopolePart1, 4р.pdf 0,17 MB
+- [x] Ra Uru Hu - Magnetic Monopole Complete, 18р.pdf 1,06 MB
 - [x] Ra Uru Hu - Partnership Analysis, 143р.pdf 9,75 MB
 - [x] Ra Uru Hu - Personality Resonance Mapping - The Way of the Mind, 100р.pdf 6,25 MB
 - [x] Ra Uru Hu - Quarters and Angles, PTL III, 155р.pdf 3,15 MB
-- [ ] Ra Uru Hu - Radical Transformations - The Four Lectures, 83р.pdf 3,12 MB
+- [x] Ra Uru Hu - Radical Transformations - The Four Lectures, 83р.pdf 3,12 MB
 - [x] Ra Uru Hu - Rave Psychology External Color Book, 154р.pdf 3,12 MB
 - [x] Ra Uru Hu - Rave Psychology I. Semester 1. The Mechanics of Conditioning, 234р.pdf 3,28 MB
 - [x] Ra Uru Hu - Rave Psychology I. Semester 2. Mapping the Not-Self Mind, 235р.pdf 3,27 MB
@@ -59,7 +59,7 @@
 - [x] Ra Uru Hu - Scenes from the Cross of Life. The Nodal Environments, 89р.pdf 2,01 MB
 - [ ] Ra Uru Hu - Story Lines, 82р.pdf 2,91 MB
 - [x] Ra Uru Hu - The 36 Roles-Genetic Continuity and Mastery of Lines, 76р.pdf 1,02 MB
-- [ ] Ra Uru Hu - The Cross of Life and the Nodes, 52р.pdf 0,55 MB
+- [x] Ra Uru Hu - The Cross of Life and the Nodes, 52р.pdf 0,55 MB
 - [x] Ra Uru Hu - Variables That Which Binds Us, 216р.pdf 5,80 MB
 - [x] Ra Uru Hu - The Meaning of Your Variable in Your Life, 65p.pdf
 - [x] Ra Uru Hu - You and the Shadow, 53р.pdf 4,29 МВ
@@ -103,7 +103,7 @@
 - [x] Ra Uru Hu - Understanding the Planets in Our Design, 43р.pdf 1,90 MB
 - [ ] Recent+History+of+Pluto.pdf 0,62 MB
 - [ ] Uranus+Past+Present+and+Future.pdf 1,80 MB
-- [ ] What About Planets in HD_Jan van den Berg - 46p.pdf 1,32 MB
+- [x] What About Planets in HD_Jan van den Berg - 46p.pdf 1,32 MB
 
 ## Rave Cosmology
 
@@ -118,12 +118,12 @@
 
 ## Rave I Ching - Line Companion
 
-- [ ] How to read the Rave I 'Ching. Jan van den Berg, 6р.pdf 0,78 MB
-- [ ] Keynotes-Rave-I-Ching, 3p.pdf 0,12 MB
+- [x] 64keys - The Blue-I-Ching, 138p.pdf 12,72 MB
+- [x] How to read the Rave I 'Ching. Jan van den Berg, 6р.pdf 0,78 MB
 - [ ] Ra Uru Hu - Rave I Ching, 65р.pdf 1,10 MB
-- [ ] Ra Uru Hu - The Complete Rave I’Ching, 133р.pdf 9,45 MB
-- [ ] Ra Uru Hu - The Rave IChing Line Companion - A Guide to 384 Lines, 542p.pdf 2,43 MB
-- [ ] Ra Uru Hu - The Rave IChing Line Companion (text only), 407p.pdf 2,35 MB
+- [x] Ra Uru Hu - The Complete Rave I’Ching, 133р.pdf 9,45 MB
+- [x] Ra Uru Hu - The Rave IChing Line Companion - A Guide to 384 Lines, 542p.pdf 2,43 MB
+- [x] Ra Uru Hu - The Rave IChing Line Companion (text only), 407p.pdf 2,35 MB
 
 ## Advanced Mechanics + Holistic Analysis
 
