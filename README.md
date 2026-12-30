@@ -177,7 +177,7 @@
 - [ ] Ra Uru Hu - BG5 Semester 1 - Small Business Analysis and Engineering, 175р.pdf 1,66 MB
 - [ ] Ra Uru Hu - BG5 Semester 2 - Small Business Analysis and Engineering, 164р.pdf 1,43 MB
 - [ ] Ra Uru Hu - BG5 Semester 3 - Implementation and Professional Practice, 174р.pdf 1,50 MB
-- [ ] Ra Uru Hu - BG5 Semester 1 Master Copy, 245р.pdf 2,66 MB
+- [x] Ra Uru Hu - BG5 Semester 1 Master Copy, 245р.pdf 2,66 MB
 - [ ] Ra Uru Hu - BG5 Semester 2 Master Copy, 164р.pdf 1,09 MB
 - [x] Ra Uru Hu - BG5 Semester 3 Master Copy, 240р.pdf 2,45 MB
 - [x] Ra Uru Hu - BG5 Student Manual 1 Revised, 223p.pdf 6,29 MB
