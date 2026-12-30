@@ -8,24 +8,24 @@
 - [x] Ra Uru Hu - Emotionality in the Time of Mutation - eBook, 24р.pdf 2,19 MB
 - [x] Ra Uru Hu - How We Connect, 15р.pdf 3,93 MB
 - [x] Ra Uru Hu - Human Design System - The Mammalian, 34р.pdf 0,98 MB
-- [ ] Ra Uru Hu - Love Book, 74p.pdf 29,14 MB
+- [x] Ra Uru Hu - Love Book, 74p.pdf 29,14 MB
 - [x] Ra Uru Hu - Nine Centered Awakening, 19р.pdf 0,63 MB
-- [ ] Ra Uru Hu - Split definitions and relationships, 23p.pdf 2,89 MB
+- [x] Ra Uru Hu - Split definitions and relationships, 23p.pdf 2,89 MB
 - [x] Ra Uru Hu - Teachers, Gurus, Priests, Prophets, Messengers, and Buddhas, 138р.pdf 3,00 MB
 - [ ] Ra Uru Hu - The 64 Evolutionary Steps, 134р.pdf 7,17 MB
 - [ ] Ra Uru Hu - The 64 Material Ways Companion Resource, 19p.pdf 0,24 MB
 - [x] Ra Uru Hu - The 64 Material Ways, 186p.pdf 11,73 MB
 - [x] Ra Uru Hu - The Architecture of Life, 256р.pdf 9,75 MB
 - [x] Ra Uru Hu - The Black Book, 126р.pdf 4,52 MB
-- [ ] Ra Uru Hu - The Clarion’s Call (a collection of posts Facebook page), 304р.pdf 1,09 MB
-- [ ] Ra Uru Hu - The Clarion's Call-Neptune's Trap, 9р.pdf 0,75 MB
+- [x] Ra Uru Hu - The Clarion’s Call (a collection of posts Facebook page), 304р.pdf 1,09 MB
+- [x] Ra Uru Hu - The Clarion's Call-Neptune's Trap, 9р.pdf 0,75 MB
 - [ ] Ra Uru Hu - THE DESIGN OF PREGNANCY, Pre-Natal Conditioning, 212p.pdf 27,14 MB
-- [ ] Ra Uru Hu - The Differentiation Lectures, 53р.pdf 2,11 MB
+- [x] Ra Uru Hu - The Differentiation Lectures, 53р.pdf 2,11 MB
 - [x] Ra Uru Hu - The Four Views, 199р.pdf 4,72 MB
 - [x] Ra Uru Hu - The Human Design System. A Complete Guide, 253р.pdf 3,60 MB
 - [ ] Ra Uru Hu - The Lines of Consequence, 79р.pdf 3,25 MB
 - [x] Ra Uru Hu - The Many Faces of Fear, 49p.pdf 11,55 MB
-- [ ] Ra Uru Hu - The Not Self, 21р.pdf 1,73 MB
+- [x] Ra Uru Hu - The Not Self, 21р.pdf 1,73 MB
 - [ ] Ra Uru Hu - THE RAVE ENCYCLOPEDIA - ABC, 129p.pdf 0,61 MB
 - [x] Ra Uru Hu - The White Book (from The Book of Letters - scan), 288p.pdf 12,77 MB
 - [ ] Ra Uru Hu - Writing on Writing, 5р.pdf 6,60 MB
